@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: firebase-upload-service
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 100MB
+
+firebase:
+  credentials:
+    path: src/main/resources/firebase-service-account.json
+  storage:
+    bucket: your-firebase-project.appspot.com
+
+logging:
+  level:
+    root: INFO
+    com.example.firebaseupload: DEBUG
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} - %msg%n'
